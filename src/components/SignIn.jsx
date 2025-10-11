@@ -265,8 +265,8 @@ function SignupForm(props) {
                                 {endAge !== "" && (isNaN(Number(endAge)) || Number(endAge) < 0) && (
                                     <p className="text-red-600 text-xs mb-2">Please enter a valid age.</p>
                                 )}
-                                {endAge !== "" && Number(endAge) < 13 && (
-                                    <p className="text-red-600 text-xs mb-2">End-User must be at least 5 years old.</p>
+                                {endAge !== "" && Number(endAge) < 8 && (
+                                    <p className="text-red-600 text-xs mb-2">End-User must be at least 8 years old.</p>
                                 )}
                             </>
                         )}

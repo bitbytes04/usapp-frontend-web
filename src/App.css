@@ -20,3 +20,9 @@
     background-color: #17616e;
     background-image: radial-gradient(circle at -91% 192%, #0000001a 62%, transparent 62.05%), radial-gradient(circle at 87% -37%, #0000001d 52%, transparent 52.05%), radial-gradient(circle at -72% -44%, #00000026 60%, transparent 60.05%), linear-gradient(130deg, #00000027 51%, transparent 51.05%);
 }
+
+@layer base {
+    ol li:marker {
+        font-weight: bold;
+    }
+}

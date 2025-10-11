@@ -19,7 +19,7 @@ const Landing = () => {
     return (
         <>
             <div className='flex flex-col justify-start min-h-screen bg-[#fff6eb]'>
-                <header className='relative flex flex-row items-center justify-center h-20 lg:h-30 shadow-2xl border-b-1 border-white object-fill bg-gray-50' role="banner">
+                <header className='relative flex flex-row items-center justify-center h-20 lg:h-25 shadow-2xl border-b-1 border-white object-fill bg-gray-50' role="banner">
                     <img src={header} alt="Header background with abstract shapes" className='w-full h-full object-cover absolute inset-0 z-0' aria-hidden="true" />
                     <img src={logo} alt="USAPP Logo" className='h-12 sm:h-15 lg:h-25 object-contain absolute top-2 left-4 sm:top-1 sm:left-20 z-10' />
 
@@ -86,11 +86,38 @@ const Landing = () => {
                         >
                             DOWNLOAD THE APP
                         </a>
+
                     </section>
                     <aside className='flex-[12] flex flex-col items-center justify-center p-4 lg:pl-0 overflow-hidden' aria-label="App showcase">
-                        <img src={showcase} alt='Screenshot of USAPP AAC app interface' className='w:[90%] lg:w-[85%]' />
+                        <div className='flex flex-col flex-grow'>
+                            <img src={showcase} alt='Screenshot of USAPP AAC app interface' className='w:[90%] lg:w-[85%] self-center' />
+                        </div>
+                        <a
+                            href='/testing'
+                            className='bg-[#265593] w-full text-white text-center sm:text-md font-bold py-2 usapp-border px-3 sm:px-10 rounded-lg hover:bg-[#3d6786] hover:text-white mt-2'
+                            aria-label="Download the USAPP AAC app for Filipinos"
+                        >
+                            BECOME A TESTER
+                        </a>
                     </aside>
                 </main>
+                <footer className='h-15 bg-gradient-to-tr from-[#022c52] to-[#605254] flex items-center justify-center px-4'>
+                    <div className="w-full flex flex-row justify-between lg:pr-20 items-center text-center py-4">
+                        <p className="text-white text-sm">
+                            &copy; {new Date().getFullYear()} UsApp. All rights reserved.
+                        </p>
+                        <div className="mt-2 flex flex-row gap-4">
+                            <a
+                                href="mailto:bitbytes.dev@gmail.com"
+                                className="text-white text-xs underline"
+                                aria-label="Contact USAPP via email"
+                            >
+                                Contact Us
+                            </a>
+
+                        </div>
+                    </div>
+                </footer>
             </div>
         </>
     );
